@@ -1,0 +1,2 @@
+#!/bin/sh
+perl "$(git rev-parse --show-toplevel)/.githooks/check-message.pl" --conventional --strip-comments "$1"
